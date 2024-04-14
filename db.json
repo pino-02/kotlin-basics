@@ -1,0 +1,221 @@
+{
+  "authors": [
+    {
+      "id": 1,
+      "firstName": "John",
+      "lastName": "Doe",
+      "age": 40,
+      "nationality": "American",
+      "publishedBooks": 2,
+      "picture": "http://example.com/john_doe.jpg"
+    },
+    {
+      "id": 2,
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "age": 35,
+      "nationality": "British",
+      "publishedBooks": 1,
+      "picture": "http://example.com/jane_smith.jpg"
+    },
+    {
+      "id": 3,
+      "firstName": "Michael",
+      "lastName": "Johnson",
+      "age": 45,
+      "nationality": "Canadian",
+      "publishedBooks": 3,
+      "picture": "http://example.com/michael_johnson.jpg"
+    },
+    {
+      "id": 4,
+      "firstName": "Maria",
+      "lastName": "Garcia",
+      "age": 38,
+      "nationality": "Spanish",
+      "publishedBooks": 1,
+      "picture": "http://example.com/maria_garcia.jpg"
+    },
+    {
+      "id": 5,
+      "firstName": "Hiroshi",
+      "lastName": "Tanaka",
+      "age": 50,
+      "nationality": "Japanese",
+      "publishedBooks": 2,
+      "picture": "http://example.com/hiroshi_tanaka.jpg"
+    },
+    {
+      "id": 6,
+      "firstName": "Sophie",
+      "lastName": "Dupont",
+      "age": 33,
+      "nationality": "French",
+      "publishedBooks": 1,
+      "picture": "http://example.com/sophie_dupont.jpg"
+    },
+    {
+      "id": 7,
+      "firstName": "Mohammed",
+      "lastName": "Ali",
+      "age": 42,
+      "nationality": "Egyptian",
+      "publishedBooks": 2,
+      "picture": "http://example.com/mohammed_ali.jpg"
+    },
+    {
+      "id": 8,
+      "firstName": "Elena",
+      "lastName": "Petrova",
+      "age": 47,
+      "nationality": "Russian",
+      "publishedBooks": 2,
+      "picture": "http://example.com/elena_petrova.jpg"
+    },
+    {
+      "id": 9,
+      "firstName": "Luis",
+      "lastName": "Rodriguez",
+      "age": 41,
+      "nationality": "Mexican",
+      "publishedBooks": 1,
+      "picture": "http://example.com/luis_rodriguez.jpg"
+    },
+    {
+      "id": 10,
+      "firstName": "Fatemeh",
+      "lastName": "Ahmadi",
+      "age": 37,
+      "nationality": "Iranian",
+      "publishedBooks": 2,
+      "picture": "http://example.com/fatemeh_ahmadi.jpg"
+    },
+    {
+      "id": 11,
+      "firstName": "Chen",
+      "lastName": "Wei",
+      "age": 48,
+      "nationality": "Chinese",
+      "publishedBooks": 1,
+      "picture": "http://example.com/chen_wei.jpg"
+    },
+    {
+      "id": 12,
+      "firstName": "Anna",
+      "lastName": "Kovalenko",
+      "age": 36,
+      "nationality": "Ukrainian",
+      "publishedBooks": 2,
+      "picture": "http://example.com/anna_kovalenko.jpg"
+    },
+    {
+      "id": 13,
+      "firstName": "Matthias",
+      "lastName": "Müller",
+      "age": 39,
+      "nationality": "German",
+      "publishedBooks": 2,
+      "picture": "http://example.com/matthias_muller.jpg"
+    },
+    {
+      "id": 14,
+      "firstName": "Marta",
+      "lastName": "Lopez",
+      "age": 43,
+      "nationality": "Argentinian",
+      "publishedBooks": 1,
+      "picture": "http://example.com/marta_lopez.jpg"
+    },
+    {
+      "id": 15,
+      "firstName": "Alessandro",
+      "lastName": "Rossi",
+      "age": 44,
+      "nationality": "Italian",
+      "publishedBooks": 2,
+      "picture": "http://example.com/alessandro_rossi.jpg"
+    }
+  ],
+  "books": [
+    {
+      "id": 1,
+      "title": "The Great Adventure",
+      "authorId": 1,
+      "genre": "Adventure",
+      "price": 19.99,
+      "bestseller": true
+    },
+    {
+      "id": 2,
+      "title": "Mystery at Midnight",
+      "authorId": 2,
+      "genre": "Mystery",
+      "price": 15.50,
+      "bestseller": false
+    },
+    {
+      "id": 3,
+      "title": "Fantasy Kingdom",
+      "authorId": 3,
+      "genre": "Fantasy",
+      "price": 24.99,
+      "bestseller": true
+    },
+    {
+      "id": 4,
+      "title": "Science Chronicles",
+      "authorId": 4,
+      "genre": "Science Fiction",
+      "price": 29.99,
+      "bestseller": false
+    },
+    {
+      "id": 5,
+      "title": "Shadows of the Past",
+      "authorId": 5,
+      "genre": "Fantasy",
+      "price": 22.99,
+      "bestseller": true
+    },
+    {
+      "id": 6,
+      "title": "The Secret of the Tower",
+      "authorId": 6,
+      "genre": "Mystery",
+      "price": 18.75,
+      "bestseller": false
+    },
+    {
+      "id": 7,
+      "title": "The Last Journey of the Adventurer",
+      "authorId": 7,
+      "genre": "Adventure",
+      "price": 21.99,
+      "bestseller": true
+    },
+    {
+      "id": 8,
+      "title": "The Secrets of the Ancient Woods",
+      "authorId": 8,
+      "genre": "Mystery",
+      "price": 12.99,
+      "bestseller": false
+    },
+    {
+      "id": 9,
+      "title": "The Mystery of the Lost City",
+      "authorId": 9,
+      "genre": "Mystery",
+      "price": 16.99,
+      "bestseller": true
+    },
+    {
+      "id": 10,
+      "title": "The Night of the Black Moon",
+      "authorId": 10,
+      "genre": "Science Fiction",
+      "price": 20.49,
+      "bestseller": false
+    }
+  ]
+}
