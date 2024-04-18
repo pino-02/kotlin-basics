@@ -5,127 +5,127 @@
       "name": "Premier League",
       "country": "England",
       "founded": "1992-02-20",
-      "average_goals_per_game": 4.1,
-      "logo_url": "https://example.com/premier-league-logo.png"
+      "averageGoalsPerGame": 4.1,
+      "logo": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FPremier_League&psig=AOvVaw2iH-cOkyYAqNH8jq0zYA2T&ust=1713519579340000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCJjxz4W8y4UDFQAAAAAdAAAAABAJ"
     },
     {
       "id": 2,
       "name": "La Liga",
       "country": "Spain",
       "founded": "1929-02-28",
-      "average_goals_per_game": 3.4,
-      "logo_url": "https://example.com/la-liga-logo.png"
+      "averageGoalsPerGame": 3.4,
+      "logo": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FFile%3ALaLiga_logo_2023.svg&psig=AOvVaw2SdULc_zGvRqx3M7lFj-qE&ust=1713519647517000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCKDU0Ki8y4UDFQAAAAAdAAAAABAE"
     },
     {
       "id": 3,
       "name": "Bundesliga",
       "country": "Germany",
       "founded": "1963-08-24",
-      "average_goals_per_game": 4.5,
-      "logo_url": "https://example.com/bundesliga-logo.png"
+      "averageGoalsPerGame": 4.5,
+      "logo": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FBundesliga&psig=AOvVaw3LZfM2O8V29ByX1ppfX5YU&ust=1713519700017000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCJjD5rq8y4UDFQAAAAAdAAAAABAE"
     },
     {
       "id": 4,
       "name": "Serie A",
       "country": "Italy",
       "founded": "1898-03-25",
-      "average_goals_per_game": 2.9,
-      "logo_url": "https://example.com/serie-a-logo.png"
+      "averageGoalsPerGame": 2.9,
+      "logo": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.m.wikipedia.org%2Fwiki%2FFile%3ASerie_A_logo_2022.svg&psig=AOvVaw1ne8RzH_AMzMvoborh0dun&ust=1713519727443000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCMjprce8y4UDFQAAAAAdAAAAABAE"
     },
     {
       "id": 5,
       "name": "Ligue 1",
       "country": "France",
       "founded": "1932-06-11",
-      "average_goals_per_game": 3.6,
-      "logo_url": "https://example.com/ligue-1-logo.png"
+      "averageGoalsPerGame": 3.6,
+      "logo": "https://www.google.com/url?sa=i&url=https%3A%2F%2Ffr.m.wikipedia.org%2Fwiki%2FFichier%3ALigue1_logo.png&psig=AOvVaw1XDJr2MqHc8DWVs91Pf5q4&ust=1713519762968000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCMi_gtq8y4UDFQAAAAAdAAAAABAE"
     },
     {
       "id": 6,
       "name": "Primeira Liga",
       "country": "Portugal",
       "founded": "1934-07-01",
-      "average_goals_per_game": 3.1,
-      "logo_url": "https://example.com/primeira-liga-logo.png"
+      "averageGoalsPerGame": 3.1,
+      "logo": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fnl.wikipedia.org%2Fwiki%2FPrimeira_Liga&psig=AOvVaw1yo7ouSlfQFsKHl78zxNe2&ust=1713519791916000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCJjwx-m8y4UDFQAAAAAdAAAAABAJ"
     },
     {
       "id": 7,
       "name": "Eredivisie",
       "country": "Netherlands",
       "founded": "1956-08-19",
-      "average_goals_per_game": 3.3,
-      "logo_url": "https://example.com/eredivisie-logo.png"
+      "averageGoalsPerGame": 3.3,
+      "logo": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fcommons.wikimedia.org%2Fwiki%2FFile%3AEredivisie_nuovo_logo.png&psig=AOvVaw2wKGc1mzAl48J0KyoDBisD&ust=1713519848154000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCLCfmo69y4UDFQAAAAAdAAAAABAE"
     },
     {
       "id": 8,
       "name": "Russian Premier League",
       "country": "Russia",
       "founded": "2001-03-15",
-      "average_goals_per_game": 2.7,
-      "logo_url": "https://example.com/russian-premier-league-logo.png"
+      "averageGoalsPerGame": 2.7,
+      "logo": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FRussian_Premier_League&psig=AOvVaw18CJ2cKKsUAXp5SKZt3c5n&ust=1713519899738000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCJiozJm9y4UDFQAAAAAdAAAAABAE"
     },
     {
       "id": 9,
       "name": "Scottish Premiership",
       "country": "Scotland",
       "founded": "1890-05-20",
-      "average_goals_per_game": 3.8,
-      "logo_url": "https://example.com/scottish-premiership-logo.png"
+      "averageGoalsPerGame": 3.8,
+      "logo": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FScottish_Premiership&psig=AOvVaw3-trPCfKS6vXYFl_FGnIDd&ust=1713519932749000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCKCg_6m9y4UDFQAAAAAdAAAAABAE"
     },
     {
       "id": 10,
       "name": "Super Lig",
       "country": "Turkey",
       "founded": "1959-04-25",
-      "average_goals_per_game": 3.4,
-      "logo_url": "https://example.com/super-lig-logo.png"
+      "averageGoalsPerGame": 3.4,
+      "logo": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fnl.wikipedia.org%2Fwiki%2FBestand%3AS%25C3%25BCper_Lig_logo.svg&psig=AOvVaw05qCSzUptoXXtwk5QoYAbN&ust=1713519996459000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCKjWnci9y4UDFQAAAAAdAAAAABAEg"
     },
     {
       "id": 11,
       "name": "Brasileirão",
       "country": "Brazil",
       "founded": "1971-08-07",
-      "average_goals_per_game": 4.3,
-      "logo_url": "https://example.com/brasileirao-logo.png"
+      "averageGoalsPerGame": 4.3,
+      "logo": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fpt.wikipedia.org%2Fwiki%2FCampeonato_Brasileiro_de_Futebol_de_2024_-_S%25C3%25A9rie_A&psig=AOvVaw14gt3qKuqgnjQR5q4xQ2SB&ust=1713520017035000&source=images&cd=vfe&opi=89978449&ved=0CBMQjRxqFwoTCOj32dO9y4UDFQAAAAAdAAAAABAE"
     },
     {
       "id": 12,
       "name": "Argentine Primera División",
       "country": "Argentina",
       "founded": "1891-02-21",
-      "average_goals_per_game": 4.1,
-      "logo_url": "https://example.com/argentine-primera-division-logo.png"
+      "averageGoalsPerGame": 4.1,
+      "logo": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fnl.wikipedia.org%2Fwiki%2FBestand%3ALogo_de_la_Liga_Profesional_de_F%25C3%25BAtbol_de_Argentina.svg&psig=AOvVaw2ox7UYjeUve-b7QMYrKL_5&ust=1713520042057000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCLiNtN-9y4UDFQAAAAAdAAAAABAU"
     },
     {
       "id": 13,
       "name": "J1 League",
       "country": "Japan",
       "founded": "1993-05-15",
-      "average_goals_per_game": 3.2,
-      "logo_url": "https://example.com/j1-league-logo.png"
+      "averageGoalsPerGame": 3.2,
+      "logo": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FJ1_League&psig=AOvVaw2J4MxL6H02KqnF-xhTqx0m&ust=1713520097492000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCOjzify9y4UDFQAAAAAdAAAAABAE"
     },
     {
       "id": 14,
       "name": "K League 1",
       "country": "South Korea",
       "founded": "1983-02-11",
-      "average_goals_per_game": 3.5,
-      "logo_url": "https://example.com/k-league-1-logo.png"
+      "averageGoalsPerGame": 3.5,
+      "logo": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FK_League_1&psig=AOvVaw2nhmjfjtrGRfztpVXR7tZx&ust=1713520129475000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCIjLgIe-y4UDFQAAAAAdAAAAABAE"
     },
     {
       "id": 15,
       "name": "Chinese Super League",
       "country": "China",
       "founded": "2004-02-01",
-      "average_goals_per_game": 4.6,
-      "logo_url": "https://example.com/chinese-super-league-logo.png"
+      "averageGoalsPerGame": 4.6,
+      "logo": "https://www.google.com/url?sa=i&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FChinese_Super_League&psig=AOvVaw31nmFl-Z9eg2RPxwyuPaFb&ust=1713520147934000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCJDX7o--y4UDFQAAAAAdAAAAABAE"
     }
   ],
   "footballTeam": [
     {
       "id": 1,
       "name": "Manchester City",
-      "league_id": 1,
+      "leagueId": 1,
       "city": "Manchester",
       "founded": "1880-04-23",
       "champion": true,
@@ -137,7 +137,7 @@
     {
       "id": 2,
       "name": "Liverpool FC",
-      "league_id": 1,
+      "leagueId": 1,
       "city": "Liverpool",
       "founded": "1892-06-03",
       "champion": false,
@@ -150,7 +150,7 @@
     {
       "id": 3,
       "name": "Real Madrid",
-      "league_id": 2,
+      "leagueId": 2,
       "city": "Madrid",
       "founded": "1902-03-06",
       "champion": true,
@@ -162,7 +162,7 @@
     {
       "id": 4,
       "name": "FC Barcelona",
-      "league_id": 2,
+      "leagueId": 2,
       "city": "Barcelona",
       "founded": "1899-11-29",
       "champion": true,
@@ -174,7 +174,7 @@
     {
       "id": 5,
       "name": "Bayern Munich",
-      "league_id": 3,
+      "leagueId": 3,
       "city": "Munich",
       "founded": "1900-02-27",
       "champion": true,
@@ -186,7 +186,7 @@
     {
       "id": 6,
       "name": "Paris Saint-Germain",
-      "league_id": 5,
+      "leagueId": 5,
       "city": "Paris",
       "founded": "1970-08-12",
       "champion": true,
@@ -198,7 +198,7 @@
     {
       "id": 7,
       "name": "Sporting CP",
-      "league_id": 6,
+      "leagueId": 6,
       "city": "Lisbon",
       "founded": "1906-07-01",
       "champion": true,
@@ -210,7 +210,7 @@
     {
       "id": 8,
       "name": "Ajax",
-      "league_id": 7,
+      "leagueId": 7,
       "city": "Amsterdam",
       "founded": "1900-03-18",
       "champion": true,
@@ -222,7 +222,7 @@
     {
       "id": 9,
       "name": "Zenit Saint Petersburg",
-      "league_id": 8,
+      "leagueId": 8,
       "city": "Saint Petersburg",
       "founded": "1925-05-25",
       "champion": true,
@@ -234,7 +234,7 @@
     {
       "id": 10,
       "name": "Rangers",
-      "league_id": 9,
+      "leagueId": 9,
       "city": "Glasgow",
       "founded": "1872-03-25",
       "champion": true,
