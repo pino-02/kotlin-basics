@@ -1,221 +1,247 @@
 {
-  "authors": [
+  "footballLeague": [
     {
       "id": 1,
-      "firstName": "John",
-      "lastName": "Doe",
-      "age": 40,
-      "nationality": "American",
-      "publishedBooks": 2,
-      "picture": "http://example.com/john_doe.jpg"
+      "name": "Premier League",
+      "country": "England",
+      "founded": "1992-02-20",
+      "average_goals_per_game": 4.1,
+      "logo_url": "https://example.com/premier-league-logo.png"
     },
     {
       "id": 2,
-      "firstName": "Jane",
-      "lastName": "Smith",
-      "age": 35,
-      "nationality": "British",
-      "publishedBooks": 1,
-      "picture": "http://example.com/jane_smith.jpg"
+      "name": "La Liga",
+      "country": "Spain",
+      "founded": "1929-02-28",
+      "average_goals_per_game": 3.4,
+      "logo_url": "https://example.com/la-liga-logo.png"
     },
     {
       "id": 3,
-      "firstName": "Michael",
-      "lastName": "Johnson",
-      "age": 45,
-      "nationality": "Canadian",
-      "publishedBooks": 3,
-      "picture": "http://example.com/michael_johnson.jpg"
+      "name": "Bundesliga",
+      "country": "Germany",
+      "founded": "1963-08-24",
+      "average_goals_per_game": 4.5,
+      "logo_url": "https://example.com/bundesliga-logo.png"
     },
     {
       "id": 4,
-      "firstName": "Maria",
-      "lastName": "Garcia",
-      "age": 38,
-      "nationality": "Spanish",
-      "publishedBooks": 1,
-      "picture": "http://example.com/maria_garcia.jpg"
+      "name": "Serie A",
+      "country": "Italy",
+      "founded": "1898-03-25",
+      "average_goals_per_game": 2.9,
+      "logo_url": "https://example.com/serie-a-logo.png"
     },
     {
       "id": 5,
-      "firstName": "Hiroshi",
-      "lastName": "Tanaka",
-      "age": 50,
-      "nationality": "Japanese",
-      "publishedBooks": 2,
-      "picture": "http://example.com/hiroshi_tanaka.jpg"
+      "name": "Ligue 1",
+      "country": "France",
+      "founded": "1932-06-11",
+      "average_goals_per_game": 3.6,
+      "logo_url": "https://example.com/ligue-1-logo.png"
     },
     {
       "id": 6,
-      "firstName": "Sophie",
-      "lastName": "Dupont",
-      "age": 33,
-      "nationality": "French",
-      "publishedBooks": 1,
-      "picture": "http://example.com/sophie_dupont.jpg"
+      "name": "Primeira Liga",
+      "country": "Portugal",
+      "founded": "1934-07-01",
+      "average_goals_per_game": 3.1,
+      "logo_url": "https://example.com/primeira-liga-logo.png"
     },
     {
       "id": 7,
-      "firstName": "Mohammed",
-      "lastName": "Ali",
-      "age": 42,
-      "nationality": "Egyptian",
-      "publishedBooks": 2,
-      "picture": "http://example.com/mohammed_ali.jpg"
+      "name": "Eredivisie",
+      "country": "Netherlands",
+      "founded": "1956-08-19",
+      "average_goals_per_game": 3.3,
+      "logo_url": "https://example.com/eredivisie-logo.png"
     },
     {
       "id": 8,
-      "firstName": "Elena",
-      "lastName": "Petrova",
-      "age": 47,
-      "nationality": "Russian",
-      "publishedBooks": 2,
-      "picture": "http://example.com/elena_petrova.jpg"
+      "name": "Russian Premier League",
+      "country": "Russia",
+      "founded": "2001-03-15",
+      "average_goals_per_game": 2.7,
+      "logo_url": "https://example.com/russian-premier-league-logo.png"
     },
     {
       "id": 9,
-      "firstName": "Luis",
-      "lastName": "Rodriguez",
-      "age": 41,
-      "nationality": "Mexican",
-      "publishedBooks": 1,
-      "picture": "http://example.com/luis_rodriguez.jpg"
+      "name": "Scottish Premiership",
+      "country": "Scotland",
+      "founded": "1890-05-20",
+      "average_goals_per_game": 3.8,
+      "logo_url": "https://example.com/scottish-premiership-logo.png"
     },
     {
       "id": 10,
-      "firstName": "Fatemeh",
-      "lastName": "Ahmadi",
-      "age": 37,
-      "nationality": "Iranian",
-      "publishedBooks": 2,
-      "picture": "http://example.com/fatemeh_ahmadi.jpg"
+      "name": "Super Lig",
+      "country": "Turkey",
+      "founded": "1959-04-25",
+      "average_goals_per_game": 3.4,
+      "logo_url": "https://example.com/super-lig-logo.png"
     },
     {
       "id": 11,
-      "firstName": "Chen",
-      "lastName": "Wei",
-      "age": 48,
-      "nationality": "Chinese",
-      "publishedBooks": 1,
-      "picture": "http://example.com/chen_wei.jpg"
+      "name": "Brasileirão",
+      "country": "Brazil",
+      "founded": "1971-08-07",
+      "average_goals_per_game": 4.3,
+      "logo_url": "https://example.com/brasileirao-logo.png"
     },
     {
       "id": 12,
-      "firstName": "Anna",
-      "lastName": "Kovalenko",
-      "age": 36,
-      "nationality": "Ukrainian",
-      "publishedBooks": 2,
-      "picture": "http://example.com/anna_kovalenko.jpg"
+      "name": "Argentine Primera División",
+      "country": "Argentina",
+      "founded": "1891-02-21",
+      "average_goals_per_game": 4.1,
+      "logo_url": "https://example.com/argentine-primera-division-logo.png"
     },
     {
       "id": 13,
-      "firstName": "Matthias",
-      "lastName": "Müller",
-      "age": 39,
-      "nationality": "German",
-      "publishedBooks": 2,
-      "picture": "http://example.com/matthias_muller.jpg"
+      "name": "J1 League",
+      "country": "Japan",
+      "founded": "1993-05-15",
+      "average_goals_per_game": 3.2,
+      "logo_url": "https://example.com/j1-league-logo.png"
     },
     {
       "id": 14,
-      "firstName": "Marta",
-      "lastName": "Lopez",
-      "age": 43,
-      "nationality": "Argentinian",
-      "publishedBooks": 1,
-      "picture": "http://example.com/marta_lopez.jpg"
+      "name": "K League 1",
+      "country": "South Korea",
+      "founded": "1983-02-11",
+      "average_goals_per_game": 3.5,
+      "logo_url": "https://example.com/k-league-1-logo.png"
     },
     {
       "id": 15,
-      "firstName": "Alessandro",
-      "lastName": "Rossi",
-      "age": 44,
-      "nationality": "Italian",
-      "publishedBooks": 2,
-      "picture": "http://example.com/alessandro_rossi.jpg"
+      "name": "Chinese Super League",
+      "country": "China",
+      "founded": "2004-02-01",
+      "average_goals_per_game": 4.6,
+      "logo_url": "https://example.com/chinese-super-league-logo.png"
     }
   ],
-  "books": [
+  "footballTeam": [
     {
       "id": 1,
-      "title": "The Great Adventure",
-      "authorId": 1,
-      "genre": "Adventure",
-      "price": 19.99,
-      "bestseller": true
+      "name": "Manchester City",
+      "league_id": 1,
+      "city": "Manchester",
+      "founded": "1880-04-23",
+      "champion": true,
+      "trophies": 9,
+      "stadium": "Etihad Stadium",
+      "manager": "Pep Guardiola",
+      "status": "CHAMPION"
     },
     {
       "id": 2,
-      "title": "Mystery at Midnight",
-      "authorId": 2,
-      "genre": "Mystery",
-      "price": 15.50,
-      "bestseller": false
+      "name": "Liverpool FC",
+      "league_id": 1,
+      "city": "Liverpool",
+      "founded": "1892-06-03",
+      "champion": false,
+      "trophies": 1,
+      "stadium": "Anfield",
+      "manager": "Jurgen Klopp",
+      "captain": "Jordan Henderson",
+      "status": "SAFE"
     },
     {
       "id": 3,
-      "title": "Fantasy Kingdom",
-      "authorId": 3,
-      "genre": "Fantasy",
-      "price": 24.99,
-      "bestseller": true
+      "name": "Real Madrid",
+      "league_id": 2,
+      "city": "Madrid",
+      "founded": "1902-03-06",
+      "champion": true,
+      "trophies": 35,
+      "stadium": "Santiago Bernabeu",
+      "manager": "Carlo Ancelotti",
+      "status": "SAFE"
     },
     {
       "id": 4,
-      "title": "Science Chronicles",
-      "authorId": 4,
-      "genre": "Science Fiction",
-      "price": 29.99,
-      "bestseller": false
+      "name": "FC Barcelona",
+      "league_id": 2,
+      "city": "Barcelona",
+      "founded": "1899-11-29",
+      "champion": true,
+      "trophies": 27,
+      "stadium": "Camp Nou",
+      "manager": "Xavi Hernandez",
+      "status": "CHAMPION"
     },
     {
       "id": 5,
-      "title": "Shadows of the Past",
-      "authorId": 5,
-      "genre": "Fantasy",
-      "price": 22.99,
-      "bestseller": true
+      "name": "Bayern Munich",
+      "league_id": 3,
+      "city": "Munich",
+      "founded": "1900-02-27",
+      "champion": true,
+      "trophies": 33,
+      "stadium": "Allianz Arena",
+      "manager": "Julian Nagelsmann",
+      "status": "SAFE"
     },
     {
       "id": 6,
-      "title": "The Secret of the Tower",
-      "authorId": 6,
-      "genre": "Mystery",
-      "price": 18.75,
-      "bestseller": false
+      "name": "Paris Saint-Germain",
+      "league_id": 5,
+      "city": "Paris",
+      "founded": "1970-08-12",
+      "champion": true,
+      "trophies": 11,
+      "stadium": "Parc des Princes",
+      "manager": "Mauricio Pochettino",
+      "status": "SAFE"
     },
     {
       "id": 7,
-      "title": "The Last Journey of the Adventurer",
-      "authorId": 7,
-      "genre": "Adventure",
-      "price": 21.99,
-      "bestseller": true
+      "name": "Sporting CP",
+      "league_id": 6,
+      "city": "Lisbon",
+      "founded": "1906-07-01",
+      "champion": true,
+      "trophies": 19,
+      "stadium": "Estádio José Alvalade",
+      "manager": "Ruben Amorim",
+      "status": "SAFE"
     },
     {
       "id": 8,
-      "title": "The Secrets of the Ancient Woods",
-      "authorId": 8,
-      "genre": "Mystery",
-      "price": 12.99,
-      "bestseller": false
+      "name": "Ajax",
+      "league_id": 7,
+      "city": "Amsterdam",
+      "founded": "1900-03-18",
+      "champion": true,
+      "trophies": 36,
+      "stadium": "Johan Cruyff Arena",
+      "manager": "Erik ten Hag",
+      "status": "DEGRADATION"
     },
     {
       "id": 9,
-      "title": "The Mystery of the Lost City",
-      "authorId": 9,
-      "genre": "Mystery",
-      "price": 16.99,
-      "bestseller": true
+      "name": "Zenit Saint Petersburg",
+      "league_id": 8,
+      "city": "Saint Petersburg",
+      "founded": "1925-05-25",
+      "champion": true,
+      "trophies": 8,
+      "stadium": "Gazprom Arena",
+      "manager": "Sergei Semak",
+      "status": "SAFE"
     },
     {
       "id": 10,
-      "title": "The Night of the Black Moon",
-      "authorId": 10,
-      "genre": "Science Fiction",
-      "price": 20.49,
-      "bestseller": false
+      "name": "Rangers",
+      "league_id": 9,
+      "city": "Glasgow",
+      "founded": "1872-03-25",
+      "champion": true,
+      "trophies": 55,
+      "stadium": "Ibrox Stadium",
+      "manager": "Steven Gerrard",
+      "status": "SAFE"
     }
   ]
 }
