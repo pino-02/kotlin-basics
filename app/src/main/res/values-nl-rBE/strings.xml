@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Voetbal competitie</string>
+    <string name="name">Naam: %s</string>
+    <string name="country">Land: %s</string>
+    <string name="founded">Opgericht: %s</string>
+    <string name="teams">Aantal teams: %d</string>
+    <string name="text_field_label">Vul nieuwe naam in</string>
+    <string name="previous_button">Vorige</string>
+    <string name="next_button">Volgende</string>
+    <string name="update_button">Werk bij</string>
+    <string name="details_league">Details</string>
+    <string name="create_league">Creëer nieuwe competitie</string>
+    <string name="expand_button_league_buttons">Zie of zie geen knoppen voor competitie.</string>
+    <string name="open_button">Openen</string>
+    <string name="delete_button">Verwijderen</string>
+    <string name="league_logo">Foto logo %s</string>
+</resources>

@@ -1,4 +1,4 @@
-package com.example.ui2portfoliodraft
+package com.example.ui2portfolio
 
 import org.junit.Test
 

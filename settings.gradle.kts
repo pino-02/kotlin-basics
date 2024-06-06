@@ -19,6 +19,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "UI2 Portfolio Draft"
+rootProject.name = "UI2 Portfolio"
 include(":app")
  

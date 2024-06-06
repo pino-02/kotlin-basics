@@ -1,3 +1,17 @@
 <resources>
-    <string name="app_name">UI2 Portfolio Draft</string>
+    <string name="app_name">Football league</string>
+    <string name="name">Name: %s</string>
+    <string name="country">Country: %s</string>
+    <string name="founded">Founded: %s</string>
+    <string name="teams">Number of teams: %d</string>
+    <string name="text_field_label">Enter new name</string>
+    <string name="previous_button">Previous</string>
+    <string name="next_button">Next</string>
+    <string name="update_button">Update</string>
+    <string name="details_league">Details</string>
+    <string name="create_league">Create new league</string>
+    <string name="expand_button_league_buttons">See or don\'t see buttons for league.</string>
+    <string name="open_button">Open</string>
+    <string name="delete_button">Delete</string>
+    <string name="league_logo">Image logo %s</string>
 </resources>

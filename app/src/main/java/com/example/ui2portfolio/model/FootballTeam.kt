@@ -1,9 +1,12 @@
-package com.example.ui2portfoliodraft.model
+package com.example.ui2portfolio.model
 
+import kotlinx.serialization.Serializable
+
+@Serializable
 data class FootballTeam(
-    val id: Int,
+    val id: String,
     val name: String,
-    val footballLeagueId: Int,
+    val footballLeagueId: String,
     val city: String,
     val founded: String,
     val champion: Boolean,
@@ -15,9 +18,9 @@ data class FootballTeam(
 
 val footballTeams = listOf(
     FootballTeam(
-        1,
+        "1",
         "Manchester City",
-        1,
+        "1",
         "Manchester",
         "1880-04-23",
         true,
@@ -26,9 +29,9 @@ val footballTeams = listOf(
         "Pep Guardiola",
         "CHAMPION"
     ), FootballTeam(
-        2,
+        "2",
         "Liverpool FC",
-        1,
+        "1",
         "Liverpool",
         "1892-06-03",
         false,
@@ -37,9 +40,9 @@ val footballTeams = listOf(
         "Jurgen Klopp",
         "SAFE"
     ),FootballTeam(
-        3,
+        "3",
         "Real Madrid",
-        2,
+        "2",
         "Madrid",
         "1902-03-06",
         true,
@@ -48,9 +51,9 @@ val footballTeams = listOf(
         "Carlo Ancelotti",
         "SAFE"
     ),FootballTeam(
-        4,
+        "4",
         "FC Barcelona",
-        2,
+        "2",
         "Barcelona",
         "1899-11-29",
         true,
@@ -59,9 +62,9 @@ val footballTeams = listOf(
         "Xavi Hernandez",
         "CHAMPION"
     ),FootballTeam(
-        5,
+        "5",
         "Bayern Munich",
-        3,
+        "3",
         "Munich",
         "1900-02-27",
         true,
@@ -70,9 +73,9 @@ val footballTeams = listOf(
         "Julian Nagelsmann",
         "SAFE"
     ),FootballTeam(
-        6,
+        "6",
         "Paris Saint-Germain",
-        5,
+        "5",
         "Paris",
         "1970-08-12",
         true,
@@ -81,9 +84,9 @@ val footballTeams = listOf(
         "Mauricio Pochettino",
         "SAFE"
     ),FootballTeam(
-        7,
+        "7",
         "Sporting CP",
-        6,
+        "6",
         "Lisbon",
         "1906-07-01",
         true,
@@ -92,9 +95,9 @@ val footballTeams = listOf(
         "Ruben Amorim",
         "SAFE"
     ),FootballTeam(
-        8,
+        "8",
         "Ajax",
-        7,
+        "7",
         "Amsterdam",
         "1900-03-18",
         true,
@@ -103,9 +106,9 @@ val footballTeams = listOf(
         "Erik ten Hag",
         "DEGRADATION"
     ),FootballTeam(
-        9,
+        "9",
         "Zenit Saint Petersburg",
-        8,
+        "8",
         "Saint Petersburg",
         "1925-05-25",
         true,
@@ -114,9 +117,9 @@ val footballTeams = listOf(
         "Sergei Semak",
         "SAFE"
     ),FootballTeam(
-        10,
+        "10",
         "Rangers",
-        9,
+        "9",
         "Glasgow",
         "1872-03-25",
         true,
